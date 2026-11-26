@@ -43,6 +43,8 @@ Whether Joe still uses it is a question for him in open item 1.
 
 - 7: Ask Claude to read a sentence the rules cannot place.
   It is planned for version 0.2, nothing is built, and it would cost money on each use.
+  You get: Fewer tasks land in the Inbox for you to sort by hand. Each use would cost money.
+  Marks: small gain, middle job, Claude does.
 
 ## 2. Working through the list
 
@@ -61,6 +63,8 @@ Whether Joe still uses it is a question for him in open item 1.
 
 - 5: `task edit` opens a task in a text editor.
   It is planned for version 0.2 and not built.
+  You get: You open a task in your editor with one command. Today you look for its file in the vault.
+  Marks: small gain, small job, Claude does.
 
 ## 3. The daily note in Obsidian
 
@@ -109,10 +113,16 @@ Whether Joe still uses it is a question for him in open item 1.
 
 - 6: `task calendar delete` and `task calendar list`.
   They are planned and not built.
+  You get: You look up or remove an event from the terminal, not in the calendar app.
+  Marks: small gain, small job, Claude does.
 - 7: More than one calendar, as in `task calendar work add`.
   It is planned and not built.
+  You get: A work event goes on its own calendar. Today every event goes on Home.
+  Marks: small gain, small job, Claude does.
 - 8: Full two-way sync between tasks and the calendar, with the password kept in the system keychain.
   It is planned for version 1.5 and not built.
+  You get: A task with a due date shows on your calendar by itself, and the password is kept in a safer place.
+  Marks: middle gain, big job, Claude does.
 
 ## 6. Domains, tags and first-time setup
 
@@ -133,13 +143,20 @@ Whether Joe still uses it is a question for him in open item 1.
 **State:** backlog
 **What it does:** A weekly note of what got done, what slipped and what comes next, with old untouched tasks flagged.
 It is planned for version 0.2, and nothing is built.
+**Works for real when:** One command writes a note of the week: what got done, what slipped and what comes next.
 
 **Left:**
 
 - 1: `task weekly` writes a summary of the week.
+  You get: Once a week you see what got done, what slipped and what comes next.
+  Marks: middle gain, middle job, Claude does, must-have.
 - 2: Tasks untouched for 14 days or more are flagged in it.
+  You get: A task you have not touched for two weeks stops hiding in the list.
+  Marks: small gain, small job, Claude does.
 - 3: `task stats` counts the tasks finished each week and by domain.
   It is planned for version 1.0.
+  You get: You see how many tasks you finish each week, and in which domain.
+  Marks: small gain, small job, Claude does.
 
 ## 8. Repeating tasks and reminders
 
@@ -147,11 +164,16 @@ It is planned for version 0.2, and nothing is built.
 **State:** backlog
 **What it does:** Tasks that come back on a schedule, and an alert on the desktop when a task is due.
 It is planned for version 1.0, and nothing is built.
+**Works for real when:** A repeating task comes back on its day by itself, and a desktop alert shows when a task is due.
 
 **Left:**
 
 - 1: Repeating tasks, as in "every Monday: weekly review".
+  You get: A task such as the weekly review comes back by itself. You stop typing it again.
+  Marks: middle gain, middle job, Claude does, must-have.
 - 2: A desktop alert when a task is due.
+  You get: You hear that a task is due without opening the daily note.
+  Marks: middle gain, middle job, Claude does, must-have.
 
 ## 9. Putting finished tasks away
 
@@ -160,11 +182,16 @@ It is planned for version 1.0, and nothing is built.
 **What it does:** Finished tasks move out of the way, and the tool stays fast with hundreds of tasks.
 It is planned for version 0.2, and nothing is built.
 Today finished task files stay with the open ones; only old daily notes are archived.
+**Works for real when:** Finished tasks move to a folder for their year, away from the open ones.
 
 **Left:**
 
 - 1: Finished tasks move to an archive folder for their year.
+  You get: The task folder holds only open tasks. Today about 126 files sit in it together.
+  Marks: small gain, small job, Claude does, must-have.
 - 2: A small index file keeps it fast past 200 tasks.
+  You get: Nothing today. The vault holds about 126 tasks, and the tool is fast with that many.
+  Marks: small gain, middle job, Claude does.
 
 ## 10. Bigger ideas for later
 
@@ -176,11 +203,23 @@ Nothing is built.
 **Left:**
 
 - 1: A full-screen view in the terminal, driven by the keyboard.
+  You get: You work through the whole list on one screen, with the keyboard.
+  Marks: small gain, big job, Claude does.
 - 2: Questions in plain words, such as "what did I finish last week?".
+  You get: You ask a question about your tasks in plain words and get the answer.
+  Marks: small gain, middle job, Claude does.
 - 3: Subtasks, and tasks that wait on other tasks.
+  You get: A big task breaks into steps, and a task can wait on another task.
+  Marks: small gain, big job, Claude does.
 - 4: A focus timer for one task at a time.
+  You get: A timer keeps you on one task at a time.
+  Marks: small gain, small job, Claude does.
 - 5: A read-only web page of the tasks.
+  You get: You see your tasks in a browser, with no terminal and no Obsidian.
+  Marks: small gain, middle job, Claude does.
 - 6: Install with one command, from npm or Homebrew.
+  You get: Nothing for you today. It makes the tool easy for other people to install.
+  Marks: small gain, small job, Claude does.
 
 ## 11. Housekeeping
 
@@ -196,10 +235,18 @@ Nothing is built.
 **Left:**
 
 - 2: Joe says if he still uses it, and if its code should stay public.
+  You get: Your answer says if any other line here is worth doing, and if the code stays public.
+  Marks: middle gain, small job, Joe answers.
   Open items: 1.
 - 3: The built copy of the `task` command is from 2026-04-01 and misses everything since.
+  You get: The task command runs the newest code, not the copy from April.
+  Marks: small gain, small job, Claude does.
   Open items: 2.
 - 4: The notes on top of the project match what is built.
+  You get: A new session reads a true picture of the project, not an old one.
+  Marks: small gain, small job, Claude does.
   Open items: 3.
 - 5: A leftover working copy from May is removed.
+  You get: One spare copy less on the disk. Nothing else changes for you.
+  Marks: small gain, small job, Claude does.
   Open items: 4.
