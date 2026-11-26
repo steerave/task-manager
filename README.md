@@ -4,6 +4,8 @@
 
 A personal CLI task manager that stores tasks as markdown files in your Obsidian vault. Add tasks in plain English, get organized daily summaries, and check off tasks directly in Obsidian.
 
+What is built and what is left is in [`docs/features.md`](docs/features.md), and open work is in [`docs/open-items.md`](docs/open-items.md).
+
 ## Features
 
 - **Natural language task creation** — type `task add "call dentist next Tuesday personal"` and the tool infers the due date, domain, priority, and category automatically
