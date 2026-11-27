@@ -27,7 +27,7 @@ Done looks like: Joe has said whether he uses it and whether it stays public, th
 
 **Status:** open
 **Feature:** TM-F11 Housekeeping
-**Plain:** The ready-to-run copy of the tool was made on 1 April and misses every change since, so running it that way gives the old behaviour.
+**Plain:** The ready-to-run copy of the task tool is from 1 April 2026 and misses every change since. It costs Joe nothing today: his daily Obsidian notes after 2 April 2026 were all made from the newest code.
 
 Found 2026-11-26, writing the feature list.
 
@@ -50,7 +50,7 @@ Done looks like: either the copy is rebuilt and the `task` command runs the newe
 
 **Status:** open
 **Feature:** TM-F11 Housekeeping
-**Plain:** The notes that describe the project are out of date in several places, so a new session reads a wrong picture.
+**Plain:** The notes that describe the Task Manager are out of date in seven places. A new Claude session reads them and gets a wrong picture of what is built.
 
 Found 2026-11-26, writing the feature list.
 
@@ -81,7 +81,7 @@ Done looks like: the worktree and its branch are removed, and `git worktree list
 
 **Status:** open
 **Feature:** TM-F7 The weekly review
-**Plain:** The task list Joe runs from a terminal has no weekly note, so nothing shows in one place what he finished, what he missed and what is due next.
+**Plain:** The task list Joe runs from a terminal has no weekly note. Nothing shows in one place what he finished, what he missed and what is due next.
 **Found:** 2026-11-26, in AgentOS item 44, writing the note behind line TM-F7-1.
 
 - The tool has 13 commands today, all registered in `src/cli.ts`: `add`, `list`, `done`, `waiting`, `update`, `priority`, `delete`, `today`, `domains list/add`, `tags list/add`, `calendar add`, `calendar today`.
@@ -102,7 +102,7 @@ Done looks like: one command writes a note in the vault with three lists (done, 
 
 **Status:** open
 **Feature:** TM-F8 Repeating tasks and reminders
-**Plain:** The task list Joe runs from a terminal cannot repeat a task, so a job that comes back every week is typed in again by hand every week.
+**Plain:** The task list Joe runs from a terminal cannot repeat a task. A job that comes back every week is typed in again by hand every week.
 **Found:** 2026-11-26, in AgentOS item 44, writing the note behind line TM-F8-1.
 
 - A task file holds six fields and no more: `name`, `due`, `tags`, `created`, `id`, `completed`. `src/core/types.ts` sets them. None of them says that a task repeats.
@@ -120,7 +120,7 @@ Done looks like: a task typed once with a repeat in it comes back on each of its
 
 **Status:** open
 **Feature:** TM-F8 Repeating tasks and reminders
-**Plain:** Joe gets no pop-up on his screen when one of his tasks is due, and the plan for that pop-up was written for Mac and Linux, not for the Windows PC he uses.
+**Plain:** Joe gets no pop-up on his screen when one of his tasks is due. The plan for that pop-up was written for Mac and Linux, not for the Windows PC he uses.
 **Found:** 2026-11-26, in AgentOS item 44, writing the note behind line TM-F8-2.
 
 - `docs/spec.md` (V1.0) promises "desktop alerts when tasks are due (macOS/Linux)". `Context/brainstorm.md` line 600 says the same and names a switch for it, `task notify --enable`. Joe's machine is Windows 11, so neither plan reaches him as written. Nothing is built either way.
@@ -137,7 +137,7 @@ Done looks like: a pop-up shows on this Windows PC on the day a task is due, Joe
 
 **Status:** open
 **Feature:** TM-F9 Putting finished tasks away
-**Plain:** All 126 of Joe's task files sit in one Obsidian folder, so the 13 tasks he still has to do are mixed in with 113 he already finished.
+**Plain:** All 126 of Joe's task files sit in one Obsidian folder. The 13 tasks he still has to do are mixed in with 113 he already finished.
 **Found:** 2026-11-26, in AgentOS item 44, writing the note behind line TM-F9-1.
 
 - The vault's `Tasks` folder is flat: 126 files, no subfolder. 113 carry `status/done` and 13 carry `status/todo`.

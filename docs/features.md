@@ -1,9 +1,11 @@
 # Features: Task Manager
 
-A command-line task list for Joe that keeps each task as a plain file in his Obsidian vault.
-He types a task in plain words, and each day gets one Obsidian note of every open task, where a ticked box marks the task done.
+A command-line task list for Joe that keeps each task as a plain file in his Obsidian folder.
+He types a task in plain words.
+Each day gets one Obsidian note of every open task, where a ticked box marks the task done.
 
-Last real work: 2026-04-15, fixing task names that a full stop mangled. Joe kept using it until 2026-06-28, the last daily note in the vault.
+The last change to the code was on 2026-04-15, a fix for task names that a full stop mangled.
+Joe kept using the task list until 2026-06-28, the date of the last daily note in his Obsidian folder.
 
 **Code:** TM
 **Use:** parked
