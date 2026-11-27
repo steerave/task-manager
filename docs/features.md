@@ -29,7 +29,7 @@ Whether Joe still uses it is a question for him in open item 1.
 
 **Id:** TM-F1
 **State:** built
-**What it does:** Joe types one sentence, such as "call dentist next Tuesday personal", and a task file lands in the vault with its due date, domain, priority and category worked out.
+**What it does:** Joe types one sentence, such as "call dentist next Tuesday personal", and the tool saves it as a task file in his Obsidian folder. It works out the due date, the domain (work, personal or projects), the priority and the category.
 
 **Done:**
 
@@ -42,16 +42,16 @@ Whether Joe still uses it is a question for him in open item 1.
 
 **Left:**
 
-- 7: Ask Claude to read a sentence the rules cannot place.
-  It is planned for version 0.2, nothing is built, and it would cost money on each use.
-  You get: Fewer tasks land in the Inbox for you to sort by hand. Each use would cost money.
+- 7: Claude builds a paid helper: when the tool's rules cannot work out where a task Joe typed belongs, an AI model reads the sentence.
+  Today the tool's fixed rules work out a task's due date and its domain (work, personal or projects). When they cannot, the task gets the Inbox tag and Joe sorts it by hand. The plan puts the helper in version 0.2, and nothing is built.
+  You get: Fewer tasks get the Inbox tag, so you sort fewer by hand. Each task the AI model reads would cost money.
   Marks: small gain, middle job, Claude does.
 
 ## 2. Working through the list
 
 **Id:** TM-F2
 **State:** built
-**What it does:** Commands to list, finish, change, delete, park and re-rank tasks from the terminal.
+**What it does:** Joe types short commands to list his tasks, finish, change or delete one, mark one as waiting on someone else, and set its priority.
 
 **Done:**
 
@@ -62,16 +62,16 @@ Whether Joe still uses it is a question for him in open item 1.
 
 **Left:**
 
-- 5: `task edit` opens a task in a text editor.
-  It is planned for version 0.2 and not built.
-  You get: You open a task in your editor with one command. Today you look for its file in the vault.
+- 5: Claude builds a command that opens one task's file in Joe's text editor.
+  Today there is no such command. To open a task's file, Joe looks for it in his Obsidian folder. The plan puts the command in version 0.2, and nothing is built.
+  You get: You type one command with the task's number, and that task's file opens in your text editor.
   Marks: small gain, small job, Claude does.
 
 ## 3. The daily note in Obsidian
 
 **Id:** TM-F3
 **State:** built
-**What it does:** One Obsidian note a day shows every open task grouped by domain, with what is waiting, what got done today and today's events.
+**What it does:** One Obsidian note a day shows every open task, grouped by domain (work, personal or projects). It also shows what is waiting, what got done today and today's events.
 
 **Done:**
 
@@ -87,7 +87,7 @@ Whether Joe still uses it is a question for him in open item 1.
 
 **Id:** TM-F4
 **State:** built
-**What it does:** A box Joe ticks in the daily note marks that task done at the next rebuild, so he never has to go back to the terminal to finish a task.
+**What it does:** Joe ticks a box beside a task in the daily Obsidian note, and the tool marks that task done when it next makes the note. He types no command to finish a task.
 
 **Done:**
 
@@ -100,7 +100,7 @@ Whether Joe still uses it is a question for him in open item 1.
 
 **Id:** TM-F5
 **State:** built
-**What it does:** Joe adds an event to his iCloud calendar in plain words, and the daily note shows today's events and the rest of the week.
+**What it does:** Joe adds an event to his iCloud calendar in plain words, and the daily Obsidian note shows today's events and the rest of the week.
 
 **Done:**
 
@@ -112,24 +112,24 @@ Whether Joe still uses it is a question for him in open item 1.
 
 **Left:**
 
-- 6: `task calendar delete` and `task calendar list`.
-  They are planned and not built.
-  You get: You look up or remove an event from the terminal, not in the calendar app.
+- 6: Claude builds two commands for Joe's iCloud calendar: one lists the coming events, and one deletes an event.
+  Today the task tool can add an event to the iCloud calendar, but it cannot list or delete one. Joe does that in the calendar app. The plan puts both commands in version 0.3, and nothing is built.
+  You get: You look up your coming events, or remove one, by typing a command. You do not open the calendar app for it.
   Marks: small gain, small job, Claude does.
-- 7: More than one calendar, as in `task calendar work add`.
-  It is planned and not built.
-  You get: A work event goes on its own calendar. Today every event goes on Home.
+- 7: Claude makes the task tool work with more than one iCloud calendar, so Joe names the calendar when he adds an event.
+  Today every event Joe adds through the task tool goes on one iCloud calendar, named Home. The plan puts this in version 0.3, and nothing is built.
+  You get: A work event goes on a work calendar, apart from your home events.
   Marks: small gain, small job, Claude does.
-- 8: Full two-way sync between tasks and the calendar, with the password kept in the system keychain.
-  It is planned for version 1.5 and not built.
-  You get: A task with a due date shows on your calendar by itself, and the password is kept in a safer place.
+- 8: Claude builds a two-way link between Joe's tasks and his iCloud calendar, and moves the iCloud password into the computer's own password store.
+  Today a task with a due date does not show on the iCloud calendar. The iCloud password is kept in a plain settings file on this PC. The plan puts this in version 1.5, and nothing is built.
+  You get: A task with a due date shows on your iCloud calendar with no typing from you. The iCloud password is kept in a safer place than a plain file.
   Marks: middle gain, big job, Claude does.
 
 ## 6. Domains, tags and first-time setup
 
 **Id:** TM-F6
 **State:** built
-**What it does:** Tags come only from one fixed list, so Obsidian searches stay tidy, and the first run asks where the vault is.
+**What it does:** The tags on a task come only from one fixed list, so Obsidian searches stay tidy. The first run asks Joe where his Obsidian folder is.
 
 **Done:**
 
@@ -148,15 +148,17 @@ It is planned for version 0.2, and nothing is built.
 
 **Left:**
 
-- 1: `task weekly` writes a summary of the week.
-  You get: Once a week you see what got done, what slipped and what comes next.
+- 1: Claude builds a command that writes one Obsidian note for the week: what got done, what slipped and what comes next.
+  Today the task tool writes one note for each day, and no note looks back over a week. The plan puts this in version 0.2, and nothing is built.
+  You get: Once a week you read one note that says what you finished, what slipped and what comes next.
   Marks: middle gain, middle job, Claude does, must-have.
-- 2: Tasks untouched for 14 days or more are flagged in it.
-  You get: A task you have not touched for two weeks stops hiding in the list.
+- 2: Claude makes the planned weekly note of Joe's tasks flag each task that was not changed for 14 days or more.
+  Today there is no weekly note yet. The daily Obsidian note shows when each task was last changed, but it does not mark the old ones. The plan puts this in version 0.2, and nothing is built.
+  You get: Once a week you see which tasks you have not touched for two weeks, without reading the whole list.
   Marks: small gain, small job, Claude does.
-- 3: `task stats` counts the tasks finished each week and by domain.
-  It is planned for version 1.0.
-  You get: You see how many tasks you finish each week, and in which domain.
+- 3: Claude builds a command that counts the tasks Joe finished each week, and how many in each domain (work, personal or projects).
+  Today the task tool keeps no count. The daily Obsidian note lists only the tasks finished that day. The plan puts this in version 1.0, and nothing is built.
+  You get: You see how many tasks you finish each week, and how they split between work, personal and projects.
   Marks: small gain, small job, Claude does.
 
 ## 8. Repeating tasks and reminders
@@ -169,11 +171,13 @@ It is planned for version 1.0, and nothing is built.
 
 **Left:**
 
-- 1: Repeating tasks, as in "every Monday: weekly review".
-  You get: A task such as the weekly review comes back by itself. You stop typing it again.
+- 1: Claude builds repeating tasks: Joe types a task once, such as "every Monday: weekly review", and the tool makes it again each Monday.
+  Today each task is made once. A task that comes back each week is typed again by Joe each week. The plan puts this in version 1.0, and nothing is built.
+  You get: You type a repeating task one time only. After that it is on your list on each of its days, with no typing.
   Marks: middle gain, middle job, Claude does, must-have.
-- 2: A desktop alert when a task is due.
-  You get: You hear that a task is due without opening the daily note.
+- 2: Claude builds an alert that pops up on the computer screen when one of Joe's tasks is due.
+  Today the task tool sends no alert. Joe sees that a task is due only when he opens the daily Obsidian note or lists his tasks. The plan puts this in version 1.0, and nothing is built.
+  You get: You are told that a task is due while you work on something else, without opening the daily note.
   Marks: middle gain, middle job, Claude does, must-have.
 
 ## 9. Putting finished tasks away
@@ -187,11 +191,13 @@ Today finished task files stay with the open ones; only old daily notes are arch
 
 **Left:**
 
-- 1: Finished tasks move to an archive folder for their year.
-  You get: The task folder holds only open tasks. Today about 126 files sit in it together.
+- 1: Claude makes the task tool move each finished task's file into an archive folder for its year.
+  Today finished task files stay in the same Obsidian folder as the open ones, about 126 files together. Only old daily notes are moved to an archive. The plan puts this in version 0.2, and nothing is built.
+  You get: The task folder in Obsidian has only your open tasks in it. The finished ones sit in a folder for their year.
   Marks: small gain, small job, Claude does, must-have.
-- 2: A small index file keeps it fast past 200 tasks.
-  You get: Nothing today. The vault holds about 126 tasks, and the tool is fast with that many.
+- 2: Claude adds a small index file that keeps the task tool fast when there are more than 200 tasks.
+  Today there is no index. Joe's Obsidian folder has about 126 task files in it, and the tool is fast with that many. The plan puts this in version 0.2, and nothing is built.
+  You get: Nothing today. The tool is fast with about 126 tasks, and the index matters only past 200.
   Marks: small gain, middle job, Claude does.
 
 ## 10. Bigger ideas for later
@@ -203,23 +209,29 @@ Nothing is built.
 
 **Left:**
 
-- 1: A full-screen view in the terminal, driven by the keyboard.
-  You get: You work through the whole list on one screen, with the keyboard.
+- 1: Claude builds a full-screen view of the task list in the terminal, which Joe moves through with the keyboard.
+  Today Joe types one command for each thing he does to a task, and the list prints as plain text. The plan puts this view in version 2.0, and nothing is built.
+  You get: You work through your whole task list on one screen, with the keyboard.
   Marks: small gain, big job, Claude does.
-- 2: Questions in plain words, such as "what did I finish last week?".
-  You get: You ask a question about your tasks in plain words and get the answer.
+- 2: Claude builds a command that answers a question Joe types in plain words, such as "what did I finish last week?".
+  Today Joe can only filter the task list by domain (work, personal or projects), due date, priority or status. The plan puts this in version 2.0, and nothing is built.
+  You get: You type a question about your tasks in plain words, and the tool gives you the answer.
   Marks: small gain, middle job, Claude does.
-- 3: Subtasks, and tasks that wait on other tasks.
-  You get: A big task breaks into steps, and a task can wait on another task.
+- 3: Claude adds subtasks to the task tool, and a way to say that one task waits on another task.
+  Today each task stands by itself. A task can be marked as waiting on someone else, but not on another task. The plan puts this in version 2.0, and nothing is built.
+  You get: You break a big task into steps, and you mark that one task waits on another.
   Marks: small gain, big job, Claude does.
-- 4: A focus timer for one task at a time.
+- 4: Claude builds a focus timer: Joe picks one task, and a timer runs while he works on that task only.
+  Today the task tool has no timer. The plan puts this in version 2.0, and nothing is built.
   You get: A timer keeps you on one task at a time.
   Marks: small gain, small job, Claude does.
-- 5: A read-only web page of the tasks.
-  You get: You see your tasks in a browser, with no terminal and no Obsidian.
+- 5: Claude builds a web page on this PC that shows Joe's tasks and cannot change them.
+  Today Joe sees his tasks in Obsidian or in the terminal only. The plan puts this page in version 2.0, and nothing is built.
+  You get: You see your tasks in a web browser, with no terminal and no Obsidian.
   Marks: small gain, middle job, Claude does.
-- 6: Install with one command, from npm or Homebrew.
-  You get: Nothing for you today. It makes the tool easy for other people to install.
+- 6: Claude sets the task tool up so that one command installs it from npm or Homebrew, two public stores for programs.
+  Today a person who wants the tool copies its code from GitHub and types the five commands of the setup guide. The plan puts this in version 1.0, and nothing is built.
+  You get: Nothing for you today. Other people could install the tool with one command.
   Marks: small gain, small job, Claude does.
 
 ## 11. Housekeeping
@@ -235,19 +247,23 @@ Nothing is built.
 
 **Left:**
 
-- 2: Joe says if he still uses it, and if its code should stay public.
-  You get: Your answer says if any other line here is worth doing, and if the code stays public.
+- 2: Joe answers two questions: does he still use the Task Manager, and does its code stay public on GitHub?
+  Today the last daily note in Joe's Obsidian folder is from 2026-06-28, and nothing shows use since. The code is public on GitHub, with no task data in it.
+  You get: Your first answer says if any other step for the Task Manager is worth doing. Your second says if its code stays public or is made private.
   Marks: middle gain, small job, Joe answers.
   Open items: 1.
-- 3: The built copy of the `task` command is from 2026-04-01 and misses everything since. Nothing on this PC runs it: the daily note is made from the source.
-  You get: Nothing today, because the daily notes were made from the newest code. It matters only when you want to type `task` by itself again.
+- 3: Claude rebuilds the ready-to-run copy of the task tool from the newest code, or changes the setup guide to say: run it from source.
+  Today the ready-to-run copy is from 2026-04-01 and misses every change since. Nothing on this PC runs it: of 49 daily notes, the last 45 were made from the newest code.
+  You get: Nothing today, because your daily notes were made from the newest code. It matters only when you want to type the task command by itself in a terminal again.
   Marks: small gain, small job, Claude does.
   Open items: 2.
-- 4: The notes on top of the project match what is built.
-  You get: A new session reads a true picture of the project, not an old one.
+- 4: Claude brings the project's own notes up to date: the read-me, the instructions for Claude, the written plan, the status notes and the change log.
+  Today seven points in these notes are out of date. For example, the read-me says 52 tests where there are about 82, and the status notes stop at 2026-04-06.
+  You get: Nothing changes in the task tool. A new Claude session reads what is built today, so it does not plan from an old picture.
   Marks: small gain, small job, Claude does.
   Open items: 3.
-- 5: A leftover working copy from May is removed.
+- 5: Claude removes a spare working copy of the project that an old Claude session left on this PC in May.
+  Today that copy, made on 2026-05-03, is still on the disk. It has no work in it that the main copy lacks, and nothing in it is unsaved.
   You get: One spare copy less on the disk. Nothing else changes for you.
   Marks: small gain, small job, Claude does.
   Open items: 4.
