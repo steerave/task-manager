@@ -152,6 +152,7 @@ It is planned for version 0.2, and nothing is built.
   Today the task tool writes one note for each day, and no note looks back over a week. The plan puts this in version 0.2, and nothing is built.
   You get: Once a week you read one note that says what you finished, what slipped and what comes next.
   Marks: middle gain, middle job, Claude does, must-have.
+  Open items: 5.
 - 2: Claude makes the planned weekly note of Joe's tasks flag each task that was not changed for 14 days or more.
   Today there is no weekly note yet. The daily Obsidian note shows when each task was last changed, but it does not mark the old ones. The plan puts this in version 0.2, and nothing is built.
   You get: Once a week you see which tasks you have not touched for two weeks, without reading the whole list.
@@ -175,10 +176,12 @@ It is planned for version 1.0, and nothing is built.
   Today each task is made once. A task that comes back each week is typed again by Joe each week. The plan puts this in version 1.0, and nothing is built.
   You get: You type a repeating task one time only. After that it is on your list on each of its days, with no typing.
   Marks: middle gain, middle job, Claude does, must-have.
+  Open items: 6.
 - 2: Claude builds an alert that pops up on the computer screen when one of Joe's tasks is due.
   Today the task tool sends no alert. Joe sees that a task is due only when he opens the daily Obsidian note or lists his tasks. The plan puts this in version 1.0, and nothing is built.
   You get: You are told that a task is due while you work on something else, without opening the daily note.
   Marks: middle gain, middle job, Claude does, must-have.
+  Open items: 7.
 
 ## 9. Putting finished tasks away
 
@@ -195,6 +198,7 @@ Today finished task files stay with the open ones; only old daily notes are arch
   Today finished task files stay in the same Obsidian folder as the open ones, about 126 files together. Only old daily notes are moved to an archive. The plan puts this in version 0.2, and nothing is built.
   You get: The task folder in Obsidian has only your open tasks in it. The finished ones sit in a folder for their year.
   Marks: small gain, small job, Claude does, must-have.
+  Open items: 8.
 - 2: Claude adds a small index file that keeps the task tool fast when there are more than 200 tasks.
   Today there is no index. Joe's Obsidian folder has about 126 task files in it, and the tool is fast with that many. The plan puts this in version 0.2, and nothing is built.
   You get: Nothing today. The tool is fast with about 126 tasks, and the index matters only past 200.

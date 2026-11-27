@@ -76,3 +76,76 @@ Found 2026-11-26, writing the feature list.
 - Its branch `claude/zealous-haibt-7cdcce` has no commit that `main` does not have, and its working tree is clean.
 
 Done looks like: the worktree and its branch are removed, and `git worktree list` shows `main` only.
+
+## 5. There is no weekly note, and every part one needs is already in the task files
+
+**Status:** open
+**Feature:** TM-F7 The weekly review
+**Plain:** The task list Joe runs from a terminal has no weekly note, so nothing shows in one place what he finished, what he missed and what is due next.
+**Found:** 2026-11-26, in AgentOS item 44, writing the note behind line TM-F7-1.
+
+- The tool has 13 commands today, all registered in `src/cli.ts`: `add`, `list`, `done`, `waiting`, `update`, `priority`, `delete`, `today`, `domains list/add`, `tags list/add`, `calendar add`, `calendar today`.
+  There is no `weekly` command, and no file in `src/commands/` for one.
+- The three lists the plan asks for need no new field in a task file.
+  Each task file already carries `completed` (the date it was ticked), `due` and a `status/` tag, so "got done" is a `completed` date inside the week, "slipped" is a `due` date inside the week with `status/todo` still on the task, and "comes next" is a `due` date in the week after.
+- `src/utils/dateUtils.ts` already holds `isThisWeek` and `isNextWeek`, and `task list --due this-week` uses them, so the week boundaries are already settled in code.
+- `src/core/noteRefresher.ts` already writes a note into the vault's `DailyNotes` folder and moves the older ones into `DailyNotes/Archive`, which holds 48 notes today. A weekly note has that pattern to copy.
+- The name is not settled. `docs/spec.md` (V0.2) and the feature line say `task weekly`; `Context/brainstorm.md` line 573 calls it `/week`. One name has to win, in the spec and in the README.
+- Run against the vault today the note would read 0 done and 13 slipped. The newest `completed` date in any task file is June 2026, and of the 13 open tasks 12 have a `due` date in the past (the latest is 2026-08-01) and one has none.
+- The stale flag of line TM-F7-2 leans on each file's modified time, which `src/core/vaultScanner.ts` takes from the filesystem. Those times are intact in the vault (2026-03-30 to 2026-06-29), so every one of the 13 open tasks would be flagged.
+
+Worth doing before item 1 is answered? No. This is a new command for a tool whose last use was 2026-06-28, and the note it would write today is two numbers and a list of months-old tasks.
+
+Done looks like: one command writes a note in the vault with three lists (done, slipped, due next week), `docs/spec.md` and `README.md` call it by the same name, and a test covers a week holding a task in each of the three states.
+
+## 6. Repeating tasks need a new field in the task file and something that fires
+
+**Status:** open
+**Feature:** TM-F8 Repeating tasks and reminders
+**Plain:** The task list Joe runs from a terminal cannot repeat a task, so a job that comes back every week is typed in again by hand every week.
+**Found:** 2026-11-26, in AgentOS item 44, writing the note behind line TM-F8-1.
+
+- A task file holds six fields and no more: `name`, `due`, `tags`, `created`, `id`, `completed`. `src/core/types.ts` sets them. None of them says that a task repeats.
+- Nothing in `src/` reads the word "every". `src/core/taskParser.ts` reads a due date, a domain, a priority and a category out of the sentence, and `chrono-node` turns "next Tuesday" into a date. A sentence like "every Monday: weekly review" would be saved as one task named after the whole sentence.
+- The two written plans do not agree on the shape. `docs/spec.md` (V1.0) and the feature line promise the plain sentence `task add "every Monday: weekly review"`; `Context/brainstorm.md` line 599 promises a flag, `--recur weekly`. The sentence form is the harder of the two, because the parser has to tell "every Monday" from a due date.
+- Nothing in this project runs by itself. Every command runs because Joe typed it. The one hook that fires without being asked is `refreshDailyNote` in `src/core/noteRefresher.ts`, which runs after `add`, `done`, `update`, `delete`, `waiting` and `priority` and on `task today`. So the next copy of a repeating task can only be made the next time Joe types a command.
+- How Joe ran it matters here. There is no `task` command on this PC (see item 2); 45 of the 49 daily notes were made through the `/today` slash command in Claude Code, which runs `npx ts-node src/cli.ts today`. If Joe does not open Claude Code on a Monday, a Monday task does not appear that day.
+- A second question comes with the field: when a repeating task is ticked, does the tool make the next copy as a new file with a new id, or move the one file's `due` date forward? The first keeps a record of each week and grows the folder; the second keeps one file and loses the history. Nothing written picks one.
+
+Worth doing before item 1 is answered? No. This changes the file format of all 126 task files in the vault, and the newest of them was touched on 2026-06-29. Ask Joe first.
+
+Done looks like: a task typed once with a repeat in it comes back on each of its days without Joe typing it again, the task file format has one new field for the repeat, the tick-and-next-copy rule is written in `docs/spec.md`, and a test proves a Monday task appears on the following Monday.
+
+## 7. The due-task alert was planned for Mac and Linux, and Joe is on Windows
+
+**Status:** open
+**Feature:** TM-F8 Repeating tasks and reminders
+**Plain:** Joe gets no pop-up on his screen when one of his tasks is due, and the plan for that pop-up was written for Mac and Linux, not for the Windows PC he uses.
+**Found:** 2026-11-26, in AgentOS item 44, writing the note behind line TM-F8-2.
+
+- `docs/spec.md` (V1.0) promises "desktop alerts when tasks are due (macOS/Linux)". `Context/brainstorm.md` line 600 says the same and names a switch for it, `task notify --enable`. Joe's machine is Windows 11, so neither plan reaches him as written. Nothing is built either way.
+- `package.json` has 10 runtime dependencies (`chalk`, `chrono-node`, `commander`, `dayjs`, `dotenv`, `fs-extra`, `gray-matter`, `inquirer`, `node-ical`, `tsdav`). None of them can raise a desktop alert, so this step either adds the project's first dependency for it or shells out to PowerShell.
+- Nothing in this project runs by itself, so the alert needs a trigger outside the tool: a Windows Task Scheduler job, or a process left running. Neither is designed, and nothing in the repo creates one.
+- An alert built today would fire at once for 12 tasks. Of the 13 open tasks, 12 are already past their due date (the latest is 2026-08-01) and one has no due date. So the rule has to be "alert on the due date", not "alert while overdue", or the first run shouts about tasks from June.
+- The due dates are dates, not times. A task file's `due` is a plain `YYYY-MM-DD` string, so nothing in a task can say the alert belongs at 9am rather than at midnight. The brainstorm's V0.3 list names a `scheduled_time` field for exactly this; it was never added.
+
+Worth doing before item 1 is answered? No. It is the largest of the unbuilt steps for a tool last used on 2026-06-28: a new dependency, a scheduled job on the PC, and a new field in the task file. Ask Joe first.
+
+Done looks like: a pop-up shows on this Windows PC on the day a task is due, Joe can switch it off with one command, the thing that fires it is written down in `README.md`, and no alert fires for a task that went past its due date before the alert was switched on.
+
+## 8. The task folder holds 113 finished files beside 13 open ones, and the id counter reads that folder
+
+**Status:** open
+**Feature:** TM-F9 Putting finished tasks away
+**Plain:** All 126 of Joe's task files sit in one Obsidian folder, so the 13 tasks he still has to do are mixed in with 113 he already finished.
+**Found:** 2026-11-26, in AgentOS item 44, writing the note behind line TM-F9-1.
+
+- The vault's `Tasks` folder is flat: 126 files, no subfolder. 113 carry `status/done` and 13 carry `status/todo`.
+- Every one of the 113 finished tasks was finished in 2026: 6 in March, 70 in April, 24 in May, 13 in June. So the move the plan asks for makes exactly one folder today, and leaves 13 files where they are. `docs/spec.md` (V0.2) names the shape `/Archive/YYYY/`.
+- `src/core/noteRefresher.ts` already does this for daily notes (`archiveOldNotes`, which uses `fs.move`), so the move itself has a working pattern in the project.
+- **The trap: three places read the task folder flat, and would stop finding an archived task.** `scanTasks` in `src/core/vaultScanner.ts` calls `fs.readdir` on `Tasks` and never walks into a subfolder; `taskPath` in `src/core/taskFile.ts` builds `Tasks/<id>.md` directly; `resolveTaskId` in `src/core/taskResolver.ts` reads the same flat list. So after a move, `task list --done` shows nothing, `task done <id>` on an archived id fails, and a task finished today and then archived drops out of the daily note's Completed Today section.
+- **The worse trap: the id counter is read out of that same folder.** `generateTaskId` in `src/utils/idGenerator.ts` reads the folder, takes the highest four-digit number it finds and adds one. Move the finished files away and the counter restarts from the highest number left behind, so ids get handed out twice. Today it happens to be safe, because the highest number in the vault is 0133 and the task holding it is open, but that is luck and not design. The archiver has to scan the archive too, or the counter has to live somewhere else.
+
+Worth doing before item 1 is answered? Only half. The tidying itself is worth little while nothing is being added, but the two traps above are facts about the code that hold whether or not Joe keeps using the tool, and the second one would quietly give two tasks the same id if the move were built without it.
+
+Done looks like: the 113 finished task files sit in a folder for 2026 under the vault's `Tasks` folder, the 13 open ones are alone at the top, `task list --done` still finds an archived task, `task done` on an archived id still works, and the next new task gets the number 0134 rather than a number already used.
