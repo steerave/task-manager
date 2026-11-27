@@ -47,7 +47,7 @@ Whether Joe still uses it is a question for him in open item 1.
 - 7: Claude builds a paid helper: when the tool's rules cannot work out where a task Joe typed belongs, an AI model reads the sentence.
   Today the tool's fixed rules work out a task's due date and its domain (work, personal or projects). When they cannot, the task gets the Inbox tag and Joe sorts it by hand. The plan puts the helper in version 0.2, and nothing is built.
   You get: Fewer tasks get the Inbox tag, so you sort fewer by hand. Each task the AI model reads would cost money.
-  Marks: small gain, middle job, Claude does.
+  Marks: roadmap, small gain, middle job, Claude does.
 
 ## 2. Working through the list
 
@@ -67,7 +67,7 @@ Whether Joe still uses it is a question for him in open item 1.
 - 5: Claude builds a command that opens one task's file in Joe's text editor.
   Today there is no such command. To open a task's file, Joe looks for it in his Obsidian folder. The plan puts the command in version 0.2, and nothing is built.
   You get: You type one command with the task's number, and that task's file opens in your text editor.
-  Marks: small gain, small job, Claude does.
+  Marks: roadmap, small gain, small job, Claude does.
 
 ## 3. The daily note in Obsidian
 
@@ -117,15 +117,15 @@ Whether Joe still uses it is a question for him in open item 1.
 - 6: Claude builds two commands for Joe's iCloud calendar: one lists the coming events, and one deletes an event.
   Today the task tool can add an event to the iCloud calendar, but it cannot list or delete one. Joe does that in the calendar app. The plan puts both commands in version 0.3, and nothing is built.
   You get: You look up your coming events, or remove one, by typing a command. You do not open the calendar app for it.
-  Marks: small gain, small job, Claude does.
+  Marks: roadmap, small gain, small job, Claude does.
 - 7: Claude makes the task tool work with more than one iCloud calendar, so Joe names the calendar when he adds an event.
   Today every event Joe adds through the task tool goes on one iCloud calendar, named Home. The plan puts this in version 0.3, and nothing is built.
   You get: A work event goes on a work calendar, apart from your home events.
-  Marks: small gain, small job, Claude does.
+  Marks: roadmap, small gain, small job, Claude does.
 - 8: Claude builds a two-way link between Joe's tasks and his iCloud calendar, and moves the iCloud password into the computer's own password store.
   Today a task with a due date does not show on the iCloud calendar. The iCloud password is kept in a plain settings file on this PC. The plan puts this in version 1.5, and nothing is built.
   You get: A task with a due date shows on your iCloud calendar with no typing from you. The iCloud password is kept in a safer place than a plain file.
-  Marks: middle gain, big job, Claude does.
+  Marks: roadmap, middle gain, big job, Claude does.
 
 ## 6. Domains, tags and first-time setup
 
@@ -162,7 +162,7 @@ It is planned for version 0.2, and nothing is built.
 - 3: Claude builds a command that counts the tasks Joe finished each week, and how many in each domain (work, personal or projects).
   Today the task tool keeps no count. The daily Obsidian note lists only the tasks finished that day. The plan puts this in version 1.0, and nothing is built.
   You get: You see how many tasks you finish each week, and how they split between work, personal and projects.
-  Marks: small gain, small job, Claude does.
+  Marks: roadmap, small gain, small job, Claude does.
 
 ## 8. Repeating tasks and reminders
 
@@ -218,27 +218,27 @@ Nothing is built.
 - 1: Claude builds a full-screen view of the task list in the terminal, which Joe moves through with the keyboard.
   Today Joe types one command for each thing he does to a task, and the list prints as plain text. The plan puts this view in version 2.0, and nothing is built.
   You get: You work through your whole task list on one screen, with the keyboard.
-  Marks: small gain, big job, Claude does.
+  Marks: roadmap, small gain, big job, Claude does.
 - 2: Claude builds a command that answers a question Joe types in plain words, such as "what did I finish last week?".
   Today Joe can only filter the task list by domain (work, personal or projects), due date, priority or status. The plan puts this in version 2.0, and nothing is built.
   You get: You type a question about your tasks in plain words, and the tool gives you the answer.
-  Marks: small gain, middle job, Claude does.
+  Marks: roadmap, small gain, middle job, Claude does.
 - 3: Claude adds subtasks to the task tool, and a way to say that one task waits on another task.
   Today each task stands by itself. A task can be marked as waiting on someone else, but not on another task. The plan puts this in version 2.0, and nothing is built.
   You get: You break a big task into steps, and you mark that one task waits on another.
-  Marks: small gain, big job, Claude does.
+  Marks: roadmap, small gain, big job, Claude does.
 - 4: Claude builds a focus timer: Joe picks one task, and a timer runs while he works on that task only.
   Today the task tool has no timer. The plan puts this in version 2.0, and nothing is built.
   You get: A timer keeps you on one task at a time.
-  Marks: small gain, small job, Claude does.
+  Marks: roadmap, small gain, small job, Claude does.
 - 5: Claude builds a web page on this PC that shows Joe's tasks and cannot change them.
   Today Joe sees his tasks in Obsidian or in the terminal only. The plan puts this page in version 2.0, and nothing is built.
   You get: You see your tasks in a web browser, with no terminal and no Obsidian.
-  Marks: small gain, middle job, Claude does.
+  Marks: roadmap, small gain, middle job, Claude does.
 - 6: Claude sets the task tool up so that one command installs it from npm or Homebrew, two public stores for programs.
   Today a person who wants the tool copies its code from GitHub and types the five commands of the setup guide. The plan puts this in version 1.0, and nothing is built.
   You get: Nothing for you today. Other people could install the tool with one command.
-  Marks: small gain, small job, Claude does.
+  Marks: roadmap, small gain, small job, Claude does.
 
 ## 11. Housekeeping
 
