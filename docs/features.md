@@ -6,6 +6,7 @@ He types a task in plain words, and each day gets one Obsidian note of every ope
 Last real work: 2026-04-15, fixing task names that a full stop mangled. Joe kept using it until 2026-06-28, the last daily note in the vault.
 
 **Code:** TM
+**Use:** parked
 
 ## How to read this file
 
