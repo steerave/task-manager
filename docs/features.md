@@ -239,8 +239,8 @@ Nothing is built.
   You get: Your answer says if any other line here is worth doing, and if the code stays public.
   Marks: middle gain, small job, Joe answers.
   Open items: 1.
-- 3: The built copy of the `task` command is from 2026-04-01 and misses everything since.
-  You get: The task command runs the newest code, not the copy from April.
+- 3: The built copy of the `task` command is from 2026-04-01 and misses everything since. Nothing on this PC runs it: the daily note is made from the source.
+  You get: Nothing today, because the daily notes were made from the newest code. It matters only when you want to type `task` by itself again.
   Marks: small gain, small job, Claude does.
   Open items: 2.
 - 4: The notes on top of the project match what is built.
