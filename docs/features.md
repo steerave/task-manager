@@ -11,7 +11,7 @@ Last real work: 2026-04-15, fixing task names that a full stop mangled. Joe kept
 ## How to read this file
 
 A feature is one thing the project does for Joe, named in plain words.
-Its state is `built` (Joe uses it today on the real thing), `half built` (a part works, and a main part is missing or was never used for real) or `backlog` (nothing is built).
+Its state is `built` (Joe uses it today on the real thing), `half built` (a part works, and a main part is missing, or Joe never used it on his real work) or `backlog` (nothing is built).
 `TM-F4` is feature 4, `TM-F4-2` is line 2 of feature 4, and `TM-3` is open item 3 of `docs/open-items.md`.
 An id never changes and is never given again.
 A line keeps its number when it moves from "Left" to "Done".
@@ -144,7 +144,7 @@ Whether Joe still uses it is a question for him in open item 1.
 **State:** backlog
 **What it does:** A weekly note of what got done, what slipped and what comes next, with old untouched tasks flagged.
 It is planned for version 0.2, and nothing is built.
-**Works for real when:** One command writes a note of the week: what got done, what slipped and what comes next.
+**Ready to use when:** One command writes a note of the week: what got done, what slipped and what comes next.
 
 **Left:**
 
@@ -168,7 +168,7 @@ It is planned for version 0.2, and nothing is built.
 **State:** backlog
 **What it does:** Tasks that come back on a schedule, and an alert on the desktop when a task is due.
 It is planned for version 1.0, and nothing is built.
-**Works for real when:** A repeating task comes back on its day by itself, and a desktop alert shows when a task is due.
+**Ready to use when:** A repeating task comes back on its day by itself, and a desktop alert shows when a task is due.
 
 **Left:**
 
@@ -190,7 +190,7 @@ It is planned for version 1.0, and nothing is built.
 **What it does:** Finished tasks move out of the way, and the tool stays fast with hundreds of tasks.
 It is planned for version 0.2, and nothing is built.
 Today finished task files stay with the open ones; only old daily notes are archived.
-**Works for real when:** Finished tasks move to a folder for their year, away from the open ones.
+**Ready to use when:** Finished tasks move to a folder for their year, away from the open ones.
 
 **Left:**
 
