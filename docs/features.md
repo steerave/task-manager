@@ -24,7 +24,7 @@ The facts are in those items.
 Every open item names its feature on its `**Feature:**` line.
 The rule is "Feature lists" in Joe's global `CLAUDE.md`.
 
-The features below marked `built` were used for real until late June 2026, and nothing shows use since.
+The features below marked `built` were in daily use until late June 2026, and nothing shows use since.
 Whether Joe still uses it is a question for him in open item 1.
 
 ## 1. Adding a task in plain words
@@ -83,7 +83,7 @@ Whether Joe still uses it is a question for him in open item 1.
 - 4: The note rebuilds itself after every command, so it is always current.
 - 5: Older notes move to an archive folder, so only today's note sits on top (2026-04-05).
 - 6: `/today` in Claude Code makes the note from the newest code.
-- 7: It was used for real: 49 daily notes, from 2026-03-30 to 2026-06-28, and about 126 task files are in the vault.
+- 7: It was in daily use: 49 daily notes, from 2026-03-30 to 2026-06-28, and about 126 task files are in the vault.
 
 ## 4. Ticking tasks off in Obsidian
 
